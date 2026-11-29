@@ -1,7 +1,16 @@
 {
  "sito": "https://www.assembleapopolareecumenica.it/",
- "aggiornato": "2026-11-28",
+ "aggiornato": "2026-11-29",
  "voci": [
+  {
+   "data": "2026-11-29",
+   "tipo": "Attualità",
+   "titolo": "Che cos'è la democrazia delegativa",
+   "riassunto": "Voti ogni cinque anni, poi per cinque anni deleghi tutto. Si chiama democrazia delegativa.",
+   "url": "https://www.assembleapopolareecumenica.it/attualita.html#che-cos-e-la-democrazia-delegativa",
+   "immagine": "https://www.assembleapopolareecumenica.it/images/ape-spot-38-che-cos-e-la-democrazia-delegativa-poster.webp",
+   "miniatura": "https://www.assembleapopolareecumenica.it/images/mini-che-cos-la-democrazia-delegativa.webp"
+  },
   {
    "data": "2026-11-28",
    "tipo": "Attualità",
