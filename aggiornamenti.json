@@ -1,7 +1,16 @@
 {
  "sito": "https://www.assembleapopolareecumenica.it/",
- "aggiornato": "2026-11-30",
+ "aggiornato": "2026-12-01",
  "voci": [
+  {
+   "data": "2026-12-01",
+   "tipo": "Attualità",
+   "titolo": "«I voti si contano, non si pesano»",
+   "riassunto": "«I voti si contano, non si pesano»: l'obiezione al voto di tutti ha duemila anni.",
+   "url": "https://www.assembleapopolareecumenica.it/attualita.html#i-voti-si-contano-non-si-pesano",
+   "immagine": "https://www.assembleapopolareecumenica.it/images/ape-spot-40-i-voti-si-contano-non-si-pesano-poster.webp",
+   "miniatura": "https://www.assembleapopolareecumenica.it/images/mini-i-voti-si-contano-non-si-pesano.webp"
+  },
   {
    "data": "2026-11-30",
    "tipo": "Attualità",
