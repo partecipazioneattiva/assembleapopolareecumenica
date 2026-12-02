@@ -70,8 +70,8 @@ def main():
 </div>
 <div class="wt-wrap">
   <div class="wt-spazio">
-    <p><strong>Vuoi raccontarti?</strong> La Web TV &egrave; aperta a chi vuole farsi conoscere: un&rsquo;associazione, un gruppo civico, un comitato, una persona. Nessuno &egrave; troppo piccolo, nessuno ha la precedenza.</p>
-    <p>Scrivici a <a href="mailto:{MAIL}">{MAIL}</a> raccontando chi sei e di che cosa vuoi parlare.</p>
+    <p><strong>Hai una proposta o vuoi essere intervistato?</strong> La Web TV &egrave; aperta a chi vuole farsi conoscere: un&rsquo;associazione, un gruppo civico, un comitato, una persona. Nessuno &egrave; troppo piccolo, nessuno ha la precedenza.</p>
+    <p>Per proposte, interviste e contributi video scrivici a <a href="mailto:{MAIL}">{MAIL}</a>, raccontando chi sei e di che cosa vuoi parlare.</p>
   </div>
   <section class="wt-ev"><h2>In evidenza</h2><ul class="wt-griglia">{ev}</ul></section>
   <section><h2>APE spiegata a puntate</h2><p>Una domanda, una risposta, un video: ogni puntata ha la sua pagina con il testo scritto.</p><ul class="wt-griglia">{''.join(righe)}</ul></section>
