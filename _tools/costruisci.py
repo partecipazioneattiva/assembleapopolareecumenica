@@ -405,7 +405,7 @@ def riscrivi_link(pezzo, uscita, copiati):
 def testa(uscita, attuale):
     # 05/10/2026: da 9 voci a 5 + il pulsante (troppe scelte fanno esitare). 06/10: l'Albo torna nel menù (Fernando: «resta difficile trovarlo»); il Patto resta nel piede e dentro la Rete.
     voci = [('./#come-funziona', 'Come funziona', None), ('progetto.html', 'Nel dettaglio', 'progetto.html'),
-            ('attualita.html', 'Attualità', 'attualita.html'), ('./#documenti', 'Documenti', None),
+            ('attualita.html', 'Attualità', 'attualita.html'), ('webtv.html', 'Web TV', 'webtv.html'), ('./#documenti', 'Documenti', None),
             ('rete.html', 'Rete APE', 'rete.html'), ('albo.html', 'Albo dei Costruttori', 'albo.html')]
     h = ''.join(f'<a href="{u}"{" aria-current=page" if attuale == f else ""}>{t}</a>'
                 for u, t, f in voci) + '<a class="ape-aderisci" href="rete.html#aderisci">Entra nei Costruttori del Progetto APE</a>' + '<a class="ape-chat" href="https://whatsapp.com/channel/0029VbDqajVKmCPWBfSQsC2J" target="_blank" rel="noopener noreferrer">&#128226; Canale WhatsApp</a>'+'<a class="ape-chat" href="https://chat.whatsapp.com/Kglv6h9DNnV5L3INuDhs7t" target="_blank" rel="noopener noreferrer">&#128172; Chat WhatsApp</a><a class="ape-fb" href="https://www.facebook.com/profile.php?id=61595012680370" target="_blank" rel="noopener noreferrer">Facebook</a><a class="ape-fb" href="dirette.html">Dirette</a>'
@@ -627,6 +627,9 @@ PAGINE_PROPRIE = {
     'attualita.html': ('Attualità: le notizie lette con la domanda dell’APE | Assemblea Popolare Ecumenica',
                        'Le notizie del giorno lette con una sola domanda: dopo il voto, quanto contano i cittadini? Oggi: la legge elettorale è firmata, e dopo il voto?',
                        'images/ape-anteprima-domanda.jpg'),
+    'webtv.html': ('Web TV APE: uno spazio per tutti | Assemblea Popolare Ecumenica',
+                   'La Web TV dell&#x27;APE nasce per dare spazio a tutti: i video del Progetto APE e, presto, le voci di associazioni, gruppi e cittadini.',
+                   'images/ape-webtv-marchio.webp'),
     'dirette.html': ('Le dirette dell’APE | Assemblea Popolare Ecumenica',
                      'Le dirette dell&#x27;APE, Assemblea Popolare Ecumenica: segui qui l&#x27;incontro in corso e rivedi gli incontri già trasmessi.',
                      'images/dirette-anteprima.jpg'),
@@ -829,7 +832,16 @@ def novita_home(voci):
     rel = lambda u: u[len(SITO):] if u.startswith(SITO) else u
     e = lambda t: html.escape(t, quote=True)
     p, altre = voci[0], voci[1:4]
-    blocco = (NOVITA_CSS +
+    # 02/12/2026 Fernando: «l'annuncio della webtv deve essere benvisibile da subito sul sito» -> fascia in cima alla home
+    fascia = ('<section class="ap-webtv" aria-label="Nasce la Web TV APE" style="background:#14284B;color:#fff;border-bottom:4px solid #C8A84B;padding:16px 20px">'
+              '<div style="max-width:980px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:14px 22px;text-align:center">'
+              '<img src="images/ape-webtv-marchio.webp" alt="Web TV APE" width="96" height="96" style="border-radius:50%;background:#fff;flex:none">'
+              '<div style="flex:1 1 300px;font-family:Montserrat,system-ui,sans-serif;line-height:1.45">'
+              '<p style="margin:0 0 4px;font-size:.85em;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#C8A84B">Novit&agrave; &middot; Nasce la Web TV APE</p>'
+              '<p style="margin:0;font-size:1.15em;font-weight:700">Uno spazio per tutti: cittadini, associazioni, comitati e gruppi, con lo stesso peso.</p></div>'
+              '<div><a href="webtv.html" style="display:inline-block;background:#C8A84B;color:#14284B;font-family:Montserrat,system-ui,sans-serif;font-weight:800;padding:12px 22px;border-radius:50px;text-decoration:none;margin:4px">Guarda la Web TV</a>'
+              '<a href="https://www.youtube.com/@assembleapopolareecumenica?sub_confirmation=1" target="_blank" rel="noopener noreferrer" style="display:inline-block;background:#fff;color:#14284B;font-family:Montserrat,system-ui,sans-serif;font-weight:800;padding:12px 22px;border-radius:50px;text-decoration:none;margin:4px">Iscriviti al canale YouTube</a></div></div></section>')
+    blocco = (fascia + NOVITA_CSS +
         f'<a class="ap-nov-barra" href="{e(rel(p["url"]))}"><b>Ultima novit&agrave;</b> &middot; {e(data_it(p["data"]))}<br>'
         + ' '.join(f'<span>{e(fr)}</span>' for fr in re.split(r'(?<=[?!.:])\s+', p['titolo'])) + ' &rarr;</a>'
         f'<aside class="ap-nov ap-nov-s" aria-label="Ultima novit&agrave;"><p class="ap-nov-t">Ultima novit&agrave;</p>'
@@ -911,6 +923,7 @@ def main():
         open(QUI + a, 'w', encoding='utf-8').write(neutro(open(PA + da, encoding='utf-8').read()))
     for uscita, (sorgente, titolo, anteprima) in PAGINE.items():
         pagina(uscita, sorgente, titolo, anteprima, copiati)
+    import webtv_ape; webtv_ape.main()      # 02/12/2026: _contenuti/webtv.html dalle puntate pubblicate
     for uscita, (titolo, desc, anteprima) in PAGINE_PROPRIE.items():
         pagina_propria(uscita, titolo, desc, anteprima)
     oggi = datetime.date.today().isoformat()
