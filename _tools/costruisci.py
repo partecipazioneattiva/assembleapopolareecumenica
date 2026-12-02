@@ -629,7 +629,7 @@ PAGINE_PROPRIE = {
                        'images/ape-anteprima-domanda.jpg'),
     'webtv.html': ('Web TV APE: uno spazio per tutti | Assemblea Popolare Ecumenica',
                    'La Web TV dell&#x27;APE nasce per dare spazio a tutti: i video del Progetto APE e, presto, le voci di associazioni, gruppi e cittadini.',
-                   'images/ape-webtv-marchio.webp'),
+                   'images/ape-webtv-anteprima.jpg'),
     'dirette.html': ('Le dirette dell’APE | Assemblea Popolare Ecumenica',
                      'Le dirette dell&#x27;APE, Assemblea Popolare Ecumenica: segui qui l&#x27;incontro in corso e rivedi gli incontri già trasmessi.',
                      'images/dirette-anteprima.jpg'),
