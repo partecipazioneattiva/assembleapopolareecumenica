@@ -1,7 +1,16 @@
 {
  "sito": "https://www.assembleapopolareecumenica.it/",
- "aggiornato": "2026-12-01",
+ "aggiornato": "2026-12-02",
  "voci": [
+  {
+   "data": "2026-12-02",
+   "tipo": "Attualità",
+   "titolo": "Quanto tempo ci vuole",
+   "riassunto": "Dal sì alla prima assemblea: quanto tempo ci vuole?",
+   "url": "https://www.assembleapopolareecumenica.it/attualita.html#quanto-tempo-ci-vuole",
+   "immagine": "https://www.assembleapopolareecumenica.it/images/ape-spot-41-quanto-tempo-ci-vuole-poster.webp",
+   "miniatura": "https://www.assembleapopolareecumenica.it/images/mini-quanto-tempo-ci-vuole.webp"
+  },
   {
    "data": "2026-12-01",
    "tipo": "Attualità",
