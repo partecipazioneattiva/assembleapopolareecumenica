@@ -841,7 +841,7 @@ def novita_home(voci):
               '<p style="margin:0;font-size:1.15em;font-weight:700">Uno spazio per tutti: cittadini, associazioni, comitati e gruppi, con lo stesso peso.</p></div>'
               '<div><a href="webtv.html" style="display:inline-block;background:#C8A84B;color:#14284B;font-family:Montserrat,system-ui,sans-serif;font-weight:800;padding:12px 22px;border-radius:50px;text-decoration:none;margin:4px">Guarda la Web TV</a>'
               '<a href="https://www.youtube.com/@assembleapopolareecumenica?sub_confirmation=1" target="_blank" rel="noopener noreferrer" style="display:inline-block;background:#fff;color:#14284B;font-family:Montserrat,system-ui,sans-serif;font-weight:800;padding:12px 22px;border-radius:50px;text-decoration:none;margin:4px">Iscriviti al canale YouTube</a></div></div></section>')
-    blocco = (fascia + NOVITA_CSS +
+    blocco = (NOVITA_CSS +
         f'<a class="ap-nov-barra" href="{e(rel(p["url"]))}"><b>Ultima novit&agrave;</b> &middot; {e(data_it(p["data"]))}<br>'
         + ' '.join(f'<span>{e(fr)}</span>' for fr in re.split(r'(?<=[?!.:])\s+', p['titolo'])) + ' &rarr;</a>'
         f'<aside class="ap-nov ap-nov-s" aria-label="Ultima novit&agrave;"><p class="ap-nov-t">Ultima novit&agrave;</p>'
@@ -854,7 +854,10 @@ def novita_home(voci):
     h = open(f, encoding='utf-8').read()
     if h.count('<!--NOVITA_HOME-->') != 1:
         stop('novita in home: segnaposto non trovato una volta sola in index.html')
-    open(f, 'w', encoding='utf-8').write(h.replace('<!--NOVITA_HOME-->', blocco))
+    if h.count('</header>') != 1:
+        stop('fascia Web TV: </header> non trovato una volta sola in index.html')
+    # la fascia sta FUORI dall'area delle novita' (che sono posizionate in modo assoluto): subito sotto il menu
+    open(f, 'w', encoding='utf-8').write(h.replace('<!--NOVITA_HOME-->', blocco).replace('</header>', '</header>' + fascia, 1))
     print(f'  index.html   novita in testata: «{p["titolo"]}» + {len(altre)} precedenti')
 
 
