@@ -1,7 +1,16 @@
 {
  "sito": "https://www.assembleapopolareecumenica.it/",
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-03",
  "voci": [
+  {
+   "data": "2026-12-03",
+   "tipo": "Attualità",
+   "titolo": "Cinque cose che puoi fare tu",
+   "riassunto": "Hai letto fin qui. Ecco cinque cose che puoi fare tu, adesso.",
+   "url": "https://www.assembleapopolareecumenica.it/attualita.html#cinque-cose-che-puoi-fare-tu",
+   "immagine": "https://www.assembleapopolareecumenica.it/images/ape-spot-42-cinque-cose-che-puoi-fare-tu-poster.webp",
+   "miniatura": "https://www.assembleapopolareecumenica.it/images/mini-cinque-cose-che-puoi-fare-tu.webp"
+  },
   {
    "data": "2026-12-02",
    "tipo": "Attualità",
