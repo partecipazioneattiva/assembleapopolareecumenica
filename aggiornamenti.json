@@ -1,7 +1,16 @@
 {
  "sito": "https://www.assembleapopolareecumenica.it/",
- "aggiornato": "2026-12-03",
+ "aggiornato": "2026-12-04",
  "voci": [
+  {
+   "data": "2026-12-04",
+   "tipo": "Attualità",
+   "titolo": "Le direttive sono leggi? No",
+   "riassunto": "«Un'assemblea di sorteggiati fa le leggi al posto del Parlamento?» No. Ecco perché.",
+   "url": "https://www.assembleapopolareecumenica.it/attualita.html#le-direttive-sono-leggi",
+   "immagine": "https://www.assembleapopolareecumenica.it/images/ape-spot-43-le-direttive-sono-leggi-poster.webp",
+   "miniatura": "https://www.assembleapopolareecumenica.it/images/mini-le-direttive-sono-leggi-no.webp"
+  },
   {
    "data": "2026-12-03",
    "tipo": "Attualità",
