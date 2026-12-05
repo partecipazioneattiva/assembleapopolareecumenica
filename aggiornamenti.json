@@ -1,7 +1,16 @@
 {
  "sito": "https://www.assembleapopolareecumenica.it/",
- "aggiornato": "2026-12-04",
+ "aggiornato": "2026-12-05",
  "voci": [
+  {
+   "data": "2026-12-05",
+   "tipo": "Attualità",
+   "titolo": "Si può togliere il Senato? L'articolo 139",
+   "riassunto": "«L'articolo 139 vieta di abolire il Senato?» No. Ti spieghiamo cosa vieta davvero.",
+   "url": "https://www.assembleapopolareecumenica.it/attualita.html#si-puo-togliere-il-senato-articolo-139",
+   "immagine": "https://www.assembleapopolareecumenica.it/images/ape-spot-44-si-puo-togliere-il-senato-articolo-139-poster.webp",
+   "miniatura": "https://www.assembleapopolareecumenica.it/images/mini-si-pu-togliere-il-senato-l-articolo-139.webp"
+  },
   {
    "data": "2026-12-04",
    "tipo": "Attualità",
