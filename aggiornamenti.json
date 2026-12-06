@@ -1,7 +1,16 @@
 {
  "sito": "https://www.assembleapopolareecumenica.it/",
- "aggiornato": "2026-12-05",
+ "aggiornato": "2026-12-06",
  "voci": [
+  {
+   "data": "2026-12-06",
+   "tipo": "Attualità",
+   "titolo": "Una sola Camera non diventa tirannia?",
+   "riassunto": "Con una sola Camera, la maggioranza può fare quello che vuole? Cinque freni dicono di no.",
+   "url": "https://www.assembleapopolareecumenica.it/attualita.html#una-camera-cinque-freni",
+   "immagine": "https://www.assembleapopolareecumenica.it/images/ape-spot-45-una-camera-cinque-freni-poster.webp",
+   "miniatura": "https://www.assembleapopolareecumenica.it/images/mini-una-sola-camera-non-diventa-tirannia.webp"
+  },
   {
    "data": "2026-12-05",
    "tipo": "Attualità",
