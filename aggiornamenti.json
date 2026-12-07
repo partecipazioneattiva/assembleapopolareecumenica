@@ -1,7 +1,16 @@
 {
  "sito": "https://www.assembleapopolareecumenica.it/",
- "aggiornato": "2026-12-06",
+ "aggiornato": "2026-12-07",
  "voci": [
+  {
+   "data": "2026-12-07",
+   "tipo": "Attualità",
+   "titolo": "Far le leggi in fretta è un pericolo?",
+   "riassunto": "Le leggi migliori sono quelle votate due volte dalle stesse forze politiche?",
+   "url": "https://www.assembleapopolareecumenica.it/attualita.html#leggi-in-fretta-o-decreti",
+   "immagine": "https://www.assembleapopolareecumenica.it/images/ape-spot-46-leggi-in-fretta-o-decreti-poster.webp",
+   "miniatura": "https://www.assembleapopolareecumenica.it/images/mini-far-le-leggi-in-fretta-un-pericolo.webp"
+  },
   {
    "data": "2026-12-06",
    "tipo": "Attualità",
