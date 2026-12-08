@@ -1,7 +1,16 @@
 {
  "sito": "https://www.assembleapopolareecumenica.it/",
- "aggiornato": "2026-12-07",
+ "aggiornato": "2026-12-08",
  "voci": [
+  {
+   "data": "2026-12-08",
+   "tipo": "Attualità",
+   "titolo": "Il referendum propositivo è un plebiscito?",
+   "riassunto": "Il referendum propositivo non diventa un plebiscito? Ti spieghiamo la differenza.",
+   "url": "https://www.assembleapopolareecumenica.it/attualita.html#referendum-propositivo-non-e-plebiscito",
+   "immagine": "https://www.assembleapopolareecumenica.it/images/ape-spot-47-referendum-propositivo-non-e-plebiscito-poster.webp",
+   "miniatura": "https://www.assembleapopolareecumenica.it/images/mini-il-referendum-propositivo-un-plebiscito.webp"
+  },
   {
    "data": "2026-12-07",
    "tipo": "Attualità",
