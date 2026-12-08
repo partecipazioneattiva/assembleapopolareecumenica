@@ -10,7 +10,10 @@ Chiamato da sito_spot.py (dopo ogni nuova puntata) e da costruisci.py (a fine bu
 import datetime, glob, html, json, os, re, subprocess, sys
 
 QUI = os.path.dirname(os.path.dirname(os.path.abspath(__file__))) + '/'
-POST = os.path.expanduser('~/Desktop/ARCHIVIO GENERALE/LAVORI/ape_spot_giornalieri/out/post/')
+# 08/12/2026: video con cifre superate (tolti) o registrati prima dell'aggiornamento (nota). Togliere il numero quando c'e' il video nuovo.
+VIDEO_TOLTO = {14, 32, 33}
+VIDEO_NOTA = {8, 9, 10, 16, 17, 28}
+POST = os.environ.get('APE_POST') or os.path.expanduser('~/Desktop/ARCHIVIO GENERALE/LAVORI/ape_spot_giornalieri/out/post/')
 SITO = 'https://www.assembleapopolareecumenica.it/'
 NOME = 'Assemblea Popolare Ecumenica'
 MESI = {m: i for i, m in enumerate(['', 'gennaio', 'febbraio', 'marzo', 'aprile', 'maggio', 'giugno', 'luglio', 'agosto',
@@ -132,6 +135,11 @@ def costruisci_pagina(d, tutte, cb):
 <a class="rp-cta" href="rete.html#aderisci">Aderisci alla Rete APE (gratis)</a>
 <nav class="rp-pn" aria-label="Altre puntate"><span>{f'&larr; <a href="{prev_["slug"]}.html">{e(prev_["titolo"])}</a>' if prev_ else ''}</span><span>{f'<a href="{next_["slug"]}.html">{e(next_["titolo"])}</a> &rarr;' if next_ else ''}</span></nav>
 </div>'''
+    if g in VIDEO_TOLTO:
+        corpo = re.sub(r'<div style="position:relative;max-width:380px.*?<p class="rp-fonte" style="margin-top:6px">.*?</p>', '<p class="rp-fonte" style="margin-top:6px">Il video di questa puntata è in aggiornamento.</p>', corpo, flags=re.S)
+        ld = json.dumps([x for x in json.loads(ld) if x['@type'] != 'VideoObject'], ensure_ascii=False).replace('</', '<\\/')
+    elif g in VIDEO_NOTA:
+        corpo = corpo.replace('con l&rsquo;intelligenza artificiale.</p>', 'con l&rsquo;intelligenza artificiale.</p>\n<p class="rp-fonte">Il video è stato registrato prima dell&rsquo;ultimo aggiornamento del progetto: i dati aggiornati sono nel testo qui sotto.</p>', 1)
     head = f'''<!DOCTYPE html>
 <html lang="it">
 <head>

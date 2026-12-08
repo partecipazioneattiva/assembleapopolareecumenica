@@ -171,62 +171,16 @@ LIBRO = ('<p style="text-align:center;margin:30px 0 6px"><img class="ap-libro" s
          '<p style="text-align:center;font-family:Montserrat,system-ui,sans-serif;font-size:.9em;color:#4a5a66;margin:0 0 26px">'
          'Il libro, di prossima pubblicazione. La sintesi si pu&ograve; gi&agrave; scaricare <a href="#documenti">qui sotto</a>.</p>\n')
 
-IN_BREVE = (
-    '<div class="pa-box" id="in-breve"><h2 class="ap-box-t">L&rsquo;APE in cinque righe</h2>'
-    '<p>Assemblee di <strong>cittadini comuni, estratti a sorte</strong>, in ogni Comune, in ogni Regione e a livello nazionale. '
-    'Non fanno leggi e non governano: mandano <strong>direttive</strong> a Comuni, Regioni e Governo. '
-    'Chi le riceve deve attuarle, oppure respingerle con un voto a maggioranza assoluta e una motivazione pubblica. '
-    'Si paga abolendo il Senato. E se nessuno risponde, decidono i cittadini con un referendum.</p>'
-    '<p style="margin:16px 0 0"><strong>Un esempio, inventato per capirci.</strong> Un gruppo di genitori chiede un attraversamento '
-    'pedonale sicuro davanti alla scuola. Porta la proposta allo sportello del Comune, che la registra in modo pubblico. '
-    'L&rsquo;assemblea del Comune la esamina e, se la approva, la trasforma in una direttiva. A quel punto il Comune ha due strade: '
-    'la realizza, oppure la respinge votando a maggioranza assoluta e spiegando pubblicamente perch&eacute;. '
-    '<strong>Far finta di niente non &egrave; pi&ugrave; possibile.</strong></p></div>\n')
+IN_BREVE = '<div class="pa-box" id="in-breve"><h2 class="ap-box-t">L&rsquo;APE in cinque righe</h2><p>Assemblee di <strong>cittadini comuni, estratti a sorte</strong>, in ogni Comune, in ogni Regione e a livello nazionale. Non fanno leggi e non governano: mandano <strong>direttive</strong> a Comuni, Regioni e Governo. Chi le riceve deve attuarle, oppure motivare in pubblico perché non lo fa, seguendo regole precise. Si finanzia in prevalenza con le risorse oggi destinate al Senato. E se chi governa non rispetta le regole, dopo un accertamento l’ultima parola può passare ai cittadini, con un referendum.</p><p style="margin:16px 0 0"><strong>Un esempio, inventato per capirci.</strong> Un gruppo di genitori chiede un attraversamento pedonale sicuro davanti alla scuola. Porta la proposta allo sportello del Comune, che la registra in modo pubblico. L&rsquo;assemblea del Comune la esamina e, se la approva, la trasforma in una direttiva. A quel punto il Comune ha due strade: la realizza, oppure la respinge con una decisione motivata, resa pubblica. <strong>Far finta di niente non &egrave; pi&ugrave; possibile.</strong></p></div>\n'
 
 # I passaggi sono quelli del «ciclo della direttiva» gia' sulla pagina (dal documento integrale v7.0), in breve.
-COME_FUNZIONA = (
-    '<h2 id="come-funziona">Come funziona, passo per passo</h2>'
-    '<ol class="ap-passi">'
-    '<li><b>Il cittadino</b> porta una proposta allo sportello del suo Comune, che la registra con ricevuta.</li>'
-    '<li><b>L&rsquo;assemblea sorteggiata</b> la esamina in sedute pubbliche, ascoltando esperti e cittadini.</li>'
-    '<li><b>Se la approva, diventa una direttiva</b>, pubblicata entro 24 ore.</li>'
-    '<li><b>L&rsquo;istituzione deve rispondere</b>: la attua, oppure la respinge con un voto a maggioranza assoluta e una motivazione pubblica.</li>'
-    '<li><b>Un organo indipendente verifica</b> che quello che &egrave; stato deciso venga fatto davvero.</li>'
-    '<li><b>Se tutto si ferma</b> per 120 giorni, si pu&ograve; chiedere un referendum: decidono i cittadini.</li>'
-    '</ol>'
-    '<div class="ap-noe">'
-    '<div class="no"><h3>L&rsquo;APE non &egrave;</h3>&#10007; un partito<br>&#10007; un governo<br>&#10007; un secondo Parlamento<br>&#10007; un organo che fa leggi</div>'
-    '<div class="si"><h3>L&rsquo;APE &egrave;</h3>&#10003; cittadini sorteggiati<br>&#10003; partecipazione permanente<br>&#10003; obbligo di risposta<br>&#10003; controllo di quello che si fa</div>'
-    '</div>\n')
+COME_FUNZIONA = '<h2 id="come-funziona">Come funziona, passo per passo</h2><ol class="ap-passi"><li><b>Il cittadino</b> porta una proposta allo sportello del suo Comune, che la registra con ricevuta.</li><li><b>L&rsquo;assemblea sorteggiata</b> la esamina in sedute pubbliche, ascoltando esperti e cittadini.</li><li><b>Se la approva, diventa una direttiva</b>, pubblicata entro 24 ore.</li><li><b>L’istituzione deve rispondere</b>: la attua, oppure la respinge con una decisione motivata in pubblico, secondo regole precise.</li><li><b>L’assemblea verifica</b> che quello che è stato deciso venga fatto davvero; un organo indipendente garantisce che le procedure siano regolari.</li><li><b>Se entro i termini</b> (120 giorni per le direttive nazionali) non c’è né l’attuazione né un rifiuto motivato, l’assemblea contesta l’inadempimento e ascolta le ragioni dell’istituzione. Se l’inadempimento viene accertato, si può chiedere un referendum: decidono i cittadini.</li></ol><div class="ap-noe"><div class="no"><h3>L&rsquo;APE non &egrave;</h3>&#10007; un partito<br>&#10007; un governo<br>&#10007; un secondo Parlamento<br>&#10007; un organo che fa leggi</div><div class="si"><h3>L&rsquo;APE &egrave;</h3>&#10003; cittadini sorteggiati<br>&#10003; partecipazione permanente<br>&#10003; obbligo di risposta<br>&#10003; controllo di quello che si fa</div></div>\n'
 
 # Tre livelli di lettura: chi ha pochi minuti, chi vuole capire, chi vuole verificare.
-LIVELLI = (
-    '<h2 id="approfondisci">Vuoi capire tutto?</h2>'
-    '<div class="ap-livelli">'
-    '<a href="#video"><b>&#9654; 6 minuti &middot; il video</b>Che cos&rsquo;&egrave;, com&rsquo;&egrave; fatta, come funziona.</a>'
-    '<a href="documenti/APE_Sintesi_Pubblica.pdf" target="_blank" rel="noopener"><b>&#128196; 7 pagine &middot; la sintesi del volume</b>Il problema, le radici, le tre leggi, i costi, le domande e i punti deboli.</a>'
-    '<a href="documenti/APE_Assemblea_Popolare_Ecumenica_v7.0.pdf" target="_blank" rel="noopener"><b>&#128209; 20 pagine &middot; il documento integrale</b>Le formule costituzionali, i costi voce per voce, le obiezioni e le risposte.</a>'
-    '</div>\n')
+LIVELLI = '<h2 id="approfondisci">Vuoi capire tutto?</h2><div class="ap-livelli"><a href="#video"><b>&#9654; 6 minuti &middot; il video</b>Che cos&rsquo;&egrave;, com&rsquo;&egrave; fatta, come funziona.</a><a href="documenti/APE_Sintesi_Pubblica.pdf" target="_blank" rel="noopener"><b>&#128196; 7 pagine &middot; la sintesi del volume</b>Il problema, le radici, le tre leggi, i costi, le domande e i punti deboli.</a><a href="documenti/APE_Assemblea_Popolare_Ecumenica_v7.1.pdf" target="_blank" rel="noopener"><b>&#128209; 22 pagine &middot; il documento integrale</b>Le formule costituzionali, i costi voce per voce, le obiezioni e le risposte.</a></div>\n'
 
 # Risposte dalla Sintesi del 26/09 (pp. 2-6), con le parole di tutti i giorni.
-FAQ = (
-    '<div class="ap-faq" id="domande"><h2>Ma allora&hellip;?</h2>'
-    '<details><summary>&Egrave; un partito?</summary><p>No. Non presenta candidati e non si vota. Anzi: chi &egrave; iscritto a un partito, '
-    'o ha avuto cariche politiche nei due anni precedenti, non pu&ograve; essere sorteggiato.</p></details>'
-    '<details><summary>Toglie potere al Parlamento?</summary><p>Non lo sostituisce e non fa leggi. Le direttive non obbligano a dire s&igrave;: '
-    'obbligano a rispondere. Non vincolano il voto del singolo parlamentare, ma l&rsquo;indirizzo del Governo.</p></details>'
-    '<details><summary>Chi ci entra?</summary><p>Cittadini estratti a sorte dalle liste elettorali, con un equilibrio di et&agrave;, '
-    'genere e territorio: oltre 46.000 persone in pi&ugrave; di 6.500 assemblee. Nessuno &egrave; eletto.</p></details>'
-    '<details><summary>Quanto costa?</summary><p>A regime 252 milioni l&rsquo;anno. Il Senato, che la riforma abolisce, nei conti della proposta ne costa 541: '
-    'il risparmio stimato con prudenza &egrave; di 250-260 milioni l&rsquo;anno. Sulla carta sarebbe 289, ma alcune spese del Senato, come immobili e pensioni gi&agrave; maturate, non spariscono.</p></details>'
-    '<details><summary>E se il Governo non risponde?</summary><p>Se una direttiva resta ferma per 120 giorni, senza essere accolta e senza un rifiuto motivato, '
-    'si pu&ograve; chiedere un referendum propositivo: lo chiedono due terzi dell&rsquo;assemblea nazionale oppure 500.000 cittadini. '
-    'Vale senza quorum, e se passa il Governo ha 180 giorni per attuarla.</p></details>'
-    '<details><summary>Chi viene sorteggiato perde il lavoro?</summary><p>&Egrave; uno dei punti deboli che la proposta stessa dichiara: '
-    'chi viene sorteggiato non deve rimetterci stipendio o posto, e dovr&agrave; garantirlo la legge che attua la riforma.</p></details>'
-    '<details><summary>&Egrave; gi&agrave; legge?</summary><p>No, &egrave; una proposta. Serve una riforma della Costituzione approvata dal Parlamento. '
-    'La strada scelta &egrave; la legge di iniziativa popolare: servono 50.000 firme, l&rsquo;obiettivo &egrave; raccoglierne dieci volte tante.</p></details>'
-    '</div>\n')
+FAQ = '<div class="ap-faq" id="domande"><h2>Ma allora&hellip;?</h2><details><summary>&Egrave; un partito?</summary><p>No. Non presenta candidati e non si vota. Anzi: chi &egrave; iscritto a un partito, o ha avuto cariche politiche nei due anni precedenti, non pu&ograve; essere sorteggiato.</p></details><details><summary>Toglie potere al Parlamento?</summary><p>Non lo sostituisce e non fa leggi. Le direttive non obbligano a dire s&igrave;: obbligano a rispondere. Non vincolano il voto del singolo parlamentare, ma l&rsquo;indirizzo del Governo.</p></details><details><summary>Chi ci entra?</summary><p>Cittadini estratti a sorte dalle liste elettorali, con un equilibrio di et&agrave;, genere e territorio: oltre 46.000 persone in pi&ugrave; di 6.500 assemblee. Nessuno &egrave; eletto.</p></details><details><summary>Quanto costa?</summary><p>Il costo stimato è di circa 256 milioni l’anno; la dotazione annua del Senato, che la riforma abolisce, è di 505 milioni. La spesa dell’APE si finanzierà in prevalenza con le risorse oggi destinate al Senato, e nel tempo porterà a un risparmio. La differenza tra le due cifre non è un risparmio netto: alcune spese del Senato, come pensioni, immobili e personale, restano a carico dello Stato per anni. Il saldo effettivo si verificherà con la sperimentazione.</p></details><details><summary>E se il Governo non risponde?</summary><p>Se entro 120 giorni una direttiva nazionale non viene attuata né respinta con un rifiuto motivato, l’assemblea nazionale contesta l’inadempimento e ascolta le ragioni dell’istituzione. Se l’inadempimento viene accertato in via definitiva, si può chiedere un referendum propositivo: lo chiedono due terzi dell’assemblea nazionale oppure, se l’assemblea non decide, 500.000 cittadini. Vale senza quorum, e se passa va attuato entro i termini del quesito, al massimo 180 giorni.</p></details><details><summary>Chi viene sorteggiato perde il lavoro?</summary><p>&Egrave; uno dei punti deboli che la proposta stessa dichiara: chi viene sorteggiato non deve rimetterci stipendio o posto, e dovr&agrave; garantirlo la legge che attua la riforma.</p></details><details><summary>&Egrave; gi&agrave; legge?</summary><p>No, &egrave; una proposta. Serve una riforma della Costituzione approvata dal Parlamento. La strada scelta &egrave; la legge di iniziativa popolare: servono 50.000 firme, l&rsquo;obiettivo &egrave; raccoglierne dieci volte tante.</p></details><p style="margin:14px 0 0;text-align:right;font-family:Montserrat,system-ui,sans-serif;font-weight:800"><a href="domande-e-risposte.html">Altre domande e risposte &rarr;</a></p></div>\n'
 
 # Fernando, 30/09/2026: «non è che PA non si può nominare» — PA si nomina (chi ha elaborato, chi
 # propone, chi aderisce); quello che NON deve passare e' la proprieta' ESCLUSIVA. Dove la pagina di PA
@@ -260,8 +214,6 @@ RISCRITTURE = {
         ('prova che la permanenza e il dovere di risposta funzionano.', 'un&rsquo;esperienza concreta di consiglio permanente e di obbligo di risposta.', 1),
         ('Va detto con chiarezza cosa la Convention Citoyenne francese dimostra e cosa no: non dimostra che il sorteggio non funziona — dimostra che il sorteggio senza obbligo di risposta e senza sbocco è teatro.',
          'Dalla Convention Citoyenne francese il progetto trae una lezione precisa: senza un obbligo di risposta e senza uno sbocco, il lavoro dei cittadini sorteggiati rischia di restare senza seguito.', 1),
-        ('(risparmio teorico: 289 milioni)',
-         '(sulla carta 289 milioni, cioè 541 meno 252, con il costo del Senato usato dalla proposta: la stima prudente tiene conto delle spese che non spariscono con il Senato, come immobili, senatori a vita in carica e pensioni già maturate)', 1),
         ('alle tante piccole associazioni — come lo è Partecipazione Attiva — che da sole pesano poco e insieme possono incidere. Per questo Partecipazione Attiva ha aperto una rete che invita',
          'alle tante piccole associazioni che da sole pesano poco e insieme possono incidere. Per questo c’è una rete che invita', 1),
     ],
@@ -294,7 +246,7 @@ RISCRITTURE = {
     ],
 }
 # pagine APE: come si chiamano qui
-INTERNE = {'ape.html': './', 'rete-ape.html': 'rete.html', 'patto.html': 'patto.html', 'albo.html': 'albo.html', 'documenti.html': './#documenti-rete'}   # patto/albo: pagine proprie
+INTERNE = {'domande-e-risposte.html': 'domande-e-risposte.html', 'ape.html': './', 'rete-ape.html': 'rete.html', 'patto.html': 'patto.html', 'albo.html': 'albo.html', 'documenti.html': './#documenti-rete'}   # patto/albo: pagine proprie
 COPIA_FISSA = ['fonts']
 FOGLI = {'css/pa-leggibilita.css': 'css/ape-leggibilita.css', 'css/pa-base.css': 'css/ape-base.css'}
 
@@ -404,7 +356,7 @@ def riscrivi_link(pezzo, uscita, copiati):
 
 def testa(uscita, attuale):
     # 05/10/2026: da 9 voci a 5 + il pulsante (troppe scelte fanno esitare). 06/10: l'Albo torna nel menù (Fernando: «resta difficile trovarlo»); il Patto resta nel piede e dentro la Rete.
-    voci = [('./#come-funziona', 'Come funziona', None), ('progetto.html', 'Nel dettaglio', 'progetto.html'),
+    voci = [('./#come-funziona', 'Come funziona', None), ('progetto.html', 'Nel dettaglio', 'progetto.html'), ('domande-e-risposte.html', 'Domande e risposte', 'domande-e-risposte.html'),
             ('attualita.html', 'Attualità', 'attualita.html'), ('webtv.html', 'Web TV', 'webtv.html'), ('./#documenti', 'Documenti', None),
             ('rete.html', 'Rete APE', 'rete.html'), ('albo.html', 'Albo dei Costruttori', 'albo.html')]
     h = ''.join(f'<a href="{u}"{" aria-current=page" if attuale == f else ""}>{t}</a>'
@@ -621,6 +573,9 @@ def scrivi_pagina(uscita, titolo, desc, anteprima, corpo, stili, da):
 # Pagine che esistono SOLO sul sito APE (02/10/2026): il contenuto sta in _contenuti/<nome>.html.
 # (uscita: titolo, descrizione, anteprima)
 PAGINE_PROPRIE = {
+    'domande-e-risposte.html': ('Domande e risposte sull’APE | Assemblea Popolare Ecumenica',
+        'Le domande più frequenti sul Progetto APE, con risposte brevi: che cos&#x27;è, che poteri ha, come lavorano le assemblee, quanto costa, come partecipare.',
+        'images/rete-ape-anteprima.jpg'),
     'patto.html': ('Patto fondativo della Rete APE | Assemblea Popolare Ecumenica',
                    'Il Patto fondativo della Rete APE: sei principi, peso paritario, un Albo pubblico. Chi lo firma non entra in un progetto altrui: ne diventa uno dei Costruttori del Progetto APE.',
                    'images/rete-ape-anteprima.jpg'),
