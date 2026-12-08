@@ -361,6 +361,8 @@ def testa(uscita, attuale):
             ('rete.html', 'Rete APE', 'rete.html'), ('albo.html', 'Albo dei Costruttori', 'albo.html')]
     h = ''.join(f'<a href="{u}"{" aria-current=page" if attuale == f else ""}>{t}</a>'
                 for u, t, f in voci) + '<a class="ape-aderisci" href="rete.html#aderisci">Entra nei Costruttori del Progetto APE</a>' + '<a class="ape-chat" href="https://whatsapp.com/channel/0029VbDqajVKmCPWBfSQsC2J" target="_blank" rel="noopener noreferrer">&#128226; Canale WhatsApp</a>'+'<a class="ape-chat" href="https://chat.whatsapp.com/Kglv6h9DNnV5L3INuDhs7t" target="_blank" rel="noopener noreferrer">&#128172; Chat WhatsApp</a><a class="ape-fb" href="https://www.facebook.com/profile.php?id=61595012680370" target="_blank" rel="noopener noreferrer">Facebook</a><a class="ape-fb" href="dirette.html">Dirette</a>'
+    # 08/12/2026 Fernando: «Domande e risposte» in evidenza
+    h = h.replace('<a href="domande-e-risposte.html">Domande e risposte</a>', '<a href="domande-e-risposte.html" style="background:#e3eefa;border:2px solid #17507a;color:#14284B">&#10067; Domande e risposte</a>')
     return ('<a class="ape-salta" href="#contenuto">Salta al contenuto</a>'
             '<header class="ape-testa"><div class="ape-testa-in">'
             '<a class="ape-marchio" href="./">'
