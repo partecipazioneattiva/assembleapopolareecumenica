@@ -1,7 +1,16 @@
 {
  "sito": "https://www.assembleapopolareecumenica.it/",
- "aggiornato": "2026-12-08",
+ "aggiornato": "2026-12-09",
  "voci": [
+  {
+   "data": "2026-12-09",
+   "tipo": "Attualità",
+   "titolo": "Paesi senza Senato da decenni",
+   "riassunto": "Svezia, Nuova Zelanda, Portogallo, Danimarca, Finlandia: una sola Camera, democrazie stabili.",
+   "url": "https://www.assembleapopolareecumenica.it/attualita.html#paesi-senza-senato",
+   "immagine": "https://www.assembleapopolareecumenica.it/images/ape-spot-48-paesi-senza-senato-poster.webp",
+   "miniatura": "https://www.assembleapopolareecumenica.it/images/mini-paesi-senza-senato-da-decenni.webp"
+  },
   {
    "data": "2026-12-08",
    "tipo": "Attualità",
