@@ -1,7 +1,16 @@
 {
  "sito": "https://www.assembleapopolareecumenica.it/",
- "aggiornato": "2026-12-09",
+ "aggiornato": "2026-12-10",
  "voci": [
+  {
+   "data": "2026-12-10",
+   "tipo": "Attualità",
+   "titolo": "E le Regioni? Senza Senato non restano sole",
+   "riassunto": "Il Senato rappresenta i territori. Chi li rappresenta senza Senato?",
+   "url": "https://www.assembleapopolareecumenica.it/attualita.html#senza-senato-le-regioni-non-restano-sole",
+   "immagine": "https://www.assembleapopolareecumenica.it/images/ape-spot-49-senza-senato-le-regioni-non-restano-sole-poster.webp",
+   "miniatura": "https://www.assembleapopolareecumenica.it/images/mini-e-le-regioni-senza-senato-non-restano-so.webp"
+  },
   {
    "data": "2026-12-09",
    "tipo": "Attualità",
