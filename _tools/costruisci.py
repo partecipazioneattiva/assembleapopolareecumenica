@@ -558,6 +558,7 @@ def scrivi_pagina(uscita, titolo, desc, anteprima, corpo, stili, da):
 <style>{neutro(STILE)}</style>
 {neutro(stili)}
 <script type="application/ld+json">{ld}</script>
+<script data-goatcounter="https://partecipazioneattiva.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
 {testa(uscita, uscita)}

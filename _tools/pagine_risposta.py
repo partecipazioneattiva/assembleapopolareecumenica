@@ -169,6 +169,7 @@ def costruisci_pagina(d, tutte, cb):
 <style>{cb.neutro(cb.STILE)}</style>
 {CSS}
 <script type="application/ld+json">{ld}</script>
+<script data-goatcounter="https://partecipazioneattiva.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
 {cb.testa(slug + '.html', 'attualita.html')}
