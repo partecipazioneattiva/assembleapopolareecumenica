@@ -1,7 +1,16 @@
 {
  "sito": "https://www.assembleapopolareecumenica.it/",
- "aggiornato": "2026-12-10",
+ "aggiornato": "2026-12-11",
  "voci": [
+  {
+   "data": "2026-12-11",
+   "tipo": "Attualità",
+   "titolo": "Premierato e APE, due domande diverse",
+   "riassunto": "Il premierato dà più forza al Governo. L'APE dà più voce ai cittadini. Servono tutti e due?",
+   "url": "https://www.assembleapopolareecumenica.it/attualita.html#premierato-e-ape-due-domande",
+   "immagine": "https://www.assembleapopolareecumenica.it/images/ape-spot-50-premierato-e-ape-due-domande-poster.webp",
+   "miniatura": "https://www.assembleapopolareecumenica.it/images/mini-premierato-e-ape-due-domande-diverse.webp"
+  },
   {
    "data": "2026-12-10",
    "tipo": "Attualità",
