@@ -1,7 +1,16 @@
 {
  "sito": "https://www.assembleapopolareecumenica.it/",
- "aggiornato": "2026-12-11",
+ "aggiornato": "2026-12-12",
  "voci": [
+  {
+   "data": "2026-12-12",
+   "tipo": "Attualità",
+   "titolo": "Perché 400 deputati",
+   "riassunto": "Il 69,64% degli italiani ha già detto che i parlamentari erano troppi. E allora, 400?",
+   "url": "https://www.assembleapopolareecumenica.it/attualita.html#perche-400-deputati",
+   "immagine": "https://www.assembleapopolareecumenica.it/images/ape-spot-51-perche-400-deputati-poster.webp",
+   "miniatura": "https://www.assembleapopolareecumenica.it/images/mini-perch-400-deputati.webp"
+  },
   {
    "data": "2026-12-11",
    "tipo": "Attualità",
