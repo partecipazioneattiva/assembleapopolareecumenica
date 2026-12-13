@@ -1,7 +1,16 @@
 {
  "sito": "https://www.assembleapopolareecumenica.it/",
- "aggiornato": "2026-12-12",
+ "aggiornato": "2026-12-13",
  "voci": [
+  {
+   "data": "2026-12-13",
+   "tipo": "Attualità",
+   "titolo": "Basta paracadutati. Una legge elettorale più chiara",
+   "riassunto": "Un candidato può presentarsi solo dove abita. E non ci sono capilista bloccati.",
+   "url": "https://www.assembleapopolareecumenica.it/attualita.html#basta-paracadutati-legge-elettorale",
+   "immagine": "https://www.assembleapopolareecumenica.it/images/ape-spot-52-basta-paracadutati-legge-elettorale-poster.webp",
+   "miniatura": "https://www.assembleapopolareecumenica.it/images/mini-basta-paracadutati-una-legge-elettorale-.webp"
+  },
   {
    "data": "2026-12-12",
    "tipo": "Attualità",
