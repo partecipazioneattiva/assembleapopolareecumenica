@@ -1,7 +1,16 @@
 {
  "sito": "https://www.assembleapopolareecumenica.it/",
- "aggiornato": "2026-12-13",
+ "aggiornato": "2026-12-14",
  "voci": [
+  {
+   "data": "2026-12-14",
+   "tipo": "Attualità",
+   "titolo": "Promesso e fatto, ogni sei mesi",
+   "riassunto": "Chi governa ha promesso. Ha mantenuto? L'APE controlla ogni sei mesi.",
+   "url": "https://www.assembleapopolareecumenica.it/attualita.html#promesso-e-fatto-ogni-sei-mesi",
+   "immagine": "https://www.assembleapopolareecumenica.it/images/ape-spot-53-promesso-e-fatto-ogni-sei-mesi-poster.webp",
+   "miniatura": "https://www.assembleapopolareecumenica.it/images/mini-promesso-e-fatto-ogni-sei-mesi.webp"
+  },
   {
    "data": "2026-12-13",
    "tipo": "Attualità",
