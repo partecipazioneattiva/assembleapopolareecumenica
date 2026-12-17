@@ -1,7 +1,16 @@
 {
  "sito": "https://www.assembleapopolareecumenica.it/",
- "aggiornato": "2026-12-15",
+ "aggiornato": "2026-12-17",
  "voci": [
+  {
+   "data": "2026-12-17",
+   "tipo": "Attualità",
+   "titolo": "Tre cose che la sperimentazione deve dirci",
+   "riassunto": "Non sappiamo ancora tutto. Ecco le tre cose che la sperimentazione deve misurare.",
+   "url": "https://www.assembleapopolareecumenica.it/attualita.html#tre-cose-che-la-sperimentazione-deve-dirci",
+   "immagine": "https://www.assembleapopolareecumenica.it/images/ape-spot-55-tre-cose-che-la-sperimentazione-deve-dirci-poster.webp",
+   "miniatura": "https://www.assembleapopolareecumenica.it/images/mini-tre-cose-che-la-sperimentazione-deve-dir.webp"
+  },
   {
    "data": "2026-12-15",
    "tipo": "Attualità",
