@@ -1,7 +1,16 @@
 {
  "sito": "https://www.assembleapopolareecumenica.it/",
- "aggiornato": "2026-12-17",
+ "aggiornato": "2026-12-18",
  "voci": [
+  {
+   "data": "2026-12-18",
+   "tipo": "Attualità",
+   "titolo": "Le sei domande più difficili",
+   "riassunto": "Le sei domande più difficili sull'APE, e dove trovare le risposte.",
+   "url": "https://www.assembleapopolareecumenica.it/attualita.html#le-sei-domande-piu-difficili",
+   "immagine": "https://www.assembleapopolareecumenica.it/images/ape-spot-56-le-sei-domande-piu-difficili-poster.webp",
+   "miniatura": "https://www.assembleapopolareecumenica.it/images/mini-le-sei-domande-pi-difficili.webp"
+  },
   {
    "data": "2026-12-17",
    "tipo": "Attualità",
