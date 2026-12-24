@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#172922">
+<title>APE · La democrazia non va in letargo</title>
+<meta name="description" content="Tre sfide in due minuti per conoscere l’Assemblea Popolare Ecumenica.">
+<meta property="og:title" content="APE · La democrazia non va in letargo">
+<meta property="og:description" content="6 domande, 3 sfide, 2 minuti. Quanto conosci il progetto APE?">
+<style>
+:root{--ink:#172922;--dark:#20382e;--gold:#ffcb3d;--yellow:#ffe990;--paper:#fffdf5;--green:#22664a;--muted:#52635a;--line:#dce1d7;--white:#fff;--red:#974d2e;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:16px;color:var(--ink);background:#f2f5ee}
+*{box-sizing:border-box}body{margin:0;min-height:100dvh;background:radial-gradient(ellipse at 50% 0%,#fff5cd 0%,#eef3eb 52%,#eef3eb 100%)}
+button,a{-webkit-tap-highlight-color:transparent}button{font:inherit;cursor:pointer}button:focus-visible,a:focus-visible{outline:3px solid #1976b9;outline-offset:3px}
+.shell{max-width:520px;margin:0 auto;min-height:100dvh;display:flex;flex-direction:column;background:var(--paper);box-shadow:0 10px 60px #293e2215}
+.top{display:flex;align-items:center;justify-content:space-between;padding:18px 22px;background:var(--dark);color:white;position:relative;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:850;font-size:1.28rem;letter-spacing:-.04em}.brand small{display:block;color:#cad9cc;font-size:.73rem;font-weight:500;letter-spacing:.02em}
+.mark{height:41px;width:41px;background:var(--gold);clip-path:polygon(25% 0,75% 0,100% 50%,75% 100%,25% 100%,0 50%);display:grid;place-items:center;font-size:1.4rem}
+.topstatus{font-size:.77rem;line-height:1.3;text-align:right;color:#e5eedd}.topstatus strong{display:block;color:var(--gold);font-size:1.04rem}
+main{flex:1;padding:22px;display:flex;flex-direction:column;justify-content:center;min-height:0}
+.hero{background:var(--gold);padding:24px 23px 26px;border-radius:26px;overflow:hidden;position:relative;isolation:isolate;box-shadow:0 6px 0 #e5ae2e}
+.hero:after{content:"";position:absolute;z-index:-1;right:-50px;top:-35px;width:220px;height:220px;opacity:.34;transform:rotate(12deg);background:repeating-linear-gradient(45deg,transparent 0 16px,#fff0b4 16px 21px)}
+.hero h1{font-size:clamp(2rem,7.5vw,3rem);line-height:1.02;letter-spacing:-.055em;margin:15px 0 13px;max-width:360px}.hero p{margin:0;max-width:330px;font-size:1.04rem;line-height:1.48}
+.mascot{display:flex;align-items:center;justify-content:space-between}.bee{font-size:3.3rem;filter:drop-shadow(0 3px 0 #6c520b35);transform:rotate(-12deg)}.clock{background:#fff3bd;border:1px solid #b68b1a2e;padding:8px 11px;border-radius:99px;font-size:.82rem;font-weight:750}
+.introline{font-size:1.08rem;font-weight:800;margin:26px 0 12px;letter-spacing:-.025em}
+.rounds{display:grid;gap:9px}.round{display:flex;align-items:center;gap:13px;border:1px solid var(--line);border-radius:16px;padding:12px;background:#fff}.hex{display:grid;place-items:center;width:44px;height:44px;flex-shrink:0;clip-path:polygon(25% 0,75% 0,100% 50%,75% 100%,25% 100%,0 50%);background:var(--yellow);font-size:1.3rem}.round strong{font-size:.96rem;line-height:1.2;display:block}.round span:last-child{font-size:.81rem;color:var(--muted)}
+.primary,.secondary{width:100%;display:flex;align-items:center;justify-content:center;text-align:center;text-decoration:none;border:0;border-radius:15px;min-height:56px;padding:14px 16px;font-weight:800;font-size:1.03rem;transition:transform .16s,background .16s}
+.primary{color:#fff;background:var(--dark);box-shadow:0 4px 0 #112017}.primary:active{transform:translateY(3px);box-shadow:0 1px 0 #112017}
+.secondary{background:#fff;border:1.5px solid var(--line);color:var(--ink)}.secondary:active{transform:scale(.99)}
+.actions{display:grid;gap:10px;margin-top:22px}.note{font-size:.82rem;color:var(--muted);text-align:center;line-height:1.45;margin:13px 0 0}.note a{color:inherit;text-underline-offset:2px}
+.progress{display:flex;gap:6px;margin:0 0 17px}.progress span{height:8px;flex:1;border-radius:9px;background:#e4e9e0}.progress span.done{background:var(--green)}.progress span.current{background:var(--gold)}
+.questhead{display:flex;align-items:center;justify-content:space-between;color:var(--muted);font-size:.85rem;font-weight:700;gap:8px}.stage{display:flex;align-items:center;gap:7px;color:var(--green)}.stage .hex{width:30px;height:30px;font-size:.95rem;background:#dcece0}
+.question{font-size:clamp(1.7rem,6.6vw,2.2rem);line-height:1.12;letter-spacing:-.04em;margin:20px 0 10px}.context{font-size:1rem;color:var(--muted);line-height:1.55;margin:0 0 20px}
+.options{display:grid;gap:11px}.option{display:flex;gap:12px;align-items:center;text-align:left;background:#fff;border:1.5px solid var(--line);border-radius:17px;padding:14px;color:var(--ink);font-weight:650;line-height:1.4;min-height:67px;width:100%}.option:not(:disabled):active{transform:scale(.99);background:#fff7d5}.letter{height:36px;width:36px;flex-shrink:0;display:grid;place-items:center;background:#f0f3e9;border-radius:11px;font-size:.9rem;font-weight:850}
+.option:disabled{cursor:default;opacity:1}.option.correct{background:#e8f4e9;border:2px solid #42835c}.option.correct .letter{background:#2c6e4c;color:white}.option.wrong{background:#fff1df;border:2px solid #c57d42}.option.wrong .letter{background:#b36636;color:#fff}.option.faded{opacity:.64}
+.feedback{border-radius:16px;margin-top:17px;padding:15px 16px;background:#edf5ee;border-left:5px solid #2c6e4c;animation:enter .2s ease-out}.feedback.retry{background:#fff4d8;border-color:#ce9017}.feedback h3{margin:0 0 5px;font-size:1.05rem}.feedback p{font-size:.96rem;line-height:1.45;margin:0;color:#33473b}
+.result{background:var(--dark);border-radius:26px;color:white;text-align:center;padding:24px 19px 25px;position:relative;overflow:hidden}
+.result .bee{font-size:4rem;transform:rotate(0)}.result h1{font-size:2rem;line-height:1.05;letter-spacing:-.045em;margin:12px 0}.result p{margin:0 auto;color:#dbe9df;line-height:1.45;max-width:320px}.score{color:var(--gold);font-size:3.3rem;font-weight:900;letter-spacing:-.06em;line-height:1.1;margin:13px 0 3px}.score small{font-size:1.25rem;font-weight:650;color:#ffefb5}.pollen{display:flex;gap:5px;justify-content:center;margin:15px 0}.pollen span{width:28px;height:30px;clip-path:polygon(25% 0,75% 0,100% 50%,75% 100%,25% 100%,0 50%);background:#536b5b}.pollen span.on{background:var(--gold)}
+.invite{border:1.5px solid #ebd275;border-radius:18px;background:#fff4c9;padding:16px;margin-top:17px}.invite h2{margin:0 0 6px;font-size:1.32rem;letter-spacing:-.025em}.invite p{font-size:.97rem;line-height:1.48;margin:0 0 10px}.schedule{font-weight:850;color:#245a41;padding:10px 0 2px}
+footer{padding:10px 15px 18px;font-size:.76rem;text-align:center;color:#68746b}footer a{color:inherit;text-underline-offset:2px}
+[hidden]{display:none!important}.sr{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@keyframes enter{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}
+@media(min-height:850px){main{padding:29px 24px}.hero{padding:32px 25px}.round{padding:14px}.question{margin-top:27px}}
+@media(max-width:350px){main{padding:16px}.top{padding:14px}.hero{padding:20px}.option{padding:11px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<link rel="canonical" href="https://www.assembleapopolareecumenica.it/gioco.html">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.assembleapopolareecumenica.it/gioco.html">
+<meta property="og:image" content="https://www.assembleapopolareecumenica.it/images/gioco-anteprima.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.ico" sizes="any">
+</head>
+<body><div class="shell">
+<header class="top"><div class="brand"><div class="mark" aria-hidden="true">🐝</div><div>APE <small>Assemblea Popolare Ecumenica</small></div></div><div class="topstatus" id="status">6 DOMANDE<strong>Il gioco</strong></div></header>
+<main id="main">
+<section id="home">
+<div class="hero"><div class="mascot"><div class="bee" aria-hidden="true">🐝</div><div class="clock">⏱ Circa 2 minuti</div></div><h1>La democrazia non va in letargo.</h1><p>Sei pronto a scoprire APE? Metti alla prova la tua curiosità. Niente pagelle, solo un po' di polline!</p></div>
+<h2 class="introline">Tre sfide, sei domande</h2>
+<div class="rounds"><div class="round"><span class="hex" aria-hidden="true">🗳️</span><div><strong>Tra un voto e l'altro</strong><span>La partecipazione non si ferma</span></div></div><div class="round"><span class="hex" aria-hidden="true">💬</span><div><strong>Meno spettatori, più protagonisti</strong><span>Come funzionerebbe APE</span></div></div><div class="round"><span class="hex" aria-hidden="true">🤝</span><div><strong>Da soli si ronza, insieme si conta</strong><span>Conoscersi e fare rete</span></div></div></div>
+<div class="actions"><button type="button" class="primary" id="start">Iniziamo a ronzare!</button></div><p class="note">Nessun account nel gioco. Nessuna raccolta di risposte. Nessun obbligo di adesione.</p>
+</section>
+<section id="quiz" hidden>
+<div class="progress" id="progress" aria-label="Avanzamento"></div>
+<div class="questhead"><span class="stage"><span class="hex" id="stageIcon" aria-hidden="true"></span><span id="stageName"></span></span><span id="counter"></span></div>
+<h1 class="question" id="qTitle" tabindex="-1"></h1><p class="context" id="qContext"></p>
+<div class="options" id="options"></div>
+<div class="feedback" id="feedback" hidden role="status" aria-live="polite"><h3 id="feedbackTitle"></h3><p id="feedbackText"></p></div>
+<div class="actions"><button type="button" class="primary" id="next" hidden>Prossima domanda</button><button type="button" class="secondary" id="restart">Torna all'inizio</button></div>
+</section>
+<section id="finish" hidden>
+<div class="result"><div class="bee" aria-hidden="true">🐝</div><h1 id="resultTitle" tabindex="-1"></h1><div class="score"><span id="score"></span><small> / 60</small></div><p>Granelli di polline raccolti</p><div class="pollen" id="pollen" aria-hidden="true"></div><p id="resultText"></p></div>
+<div class="invite"><h2>Vuoi conoscere meglio APE?</h2><p>Le domande sono il punto di partenza. Scopri il progetto, confrontati e porta le tue curiosità.</p><div class="schedule">📅 Martedì e venerdì, ore 21:00</div><p>Incontri online su Zoom. Per ricevere il link scrivi a <a href="mailto:info@assembleapopolareecumenica.it">info@assembleapopolareecumenica.it</a>.</p><a class="primary" href="rete.html" rel="noopener" target="_blank">Scopri la Rete APE</a><p><a href="https://chat.whatsapp.com/Kglv6h9DNnV5L3INuDhs7t" rel="noopener" target="_blank">Entra nella chat WhatsApp e dì la tua</a> (numeri visibili)</p></div>
+<div class="actions"><button type="button" class="secondary" id="copy">Sfida un amico</button><button type="button" class="secondary" id="again">Gioca di nuovo</button></div><p class="note" id="copyStatus" role="status"></p><p class="note">APE è una proposta di riforma costituzionale, non una legge vigente. Il punteggio valuta le conoscenze del progetto, non le opinioni politiche.</p>
+</section>
+</main><footer><a href="progetto.html" target="_blank" rel="noopener">Approfondisci la proposta APE</a> · Gioco civico APE</footer></div>
+<script>
+const questions=[
+{stage:0,title:"APE, oggi, che cos'è?",context:"Occhio: una sola è giusta, e le altre suonano bene.",opts:["Una proposta di riforma costituzionale, non ancora in vigore.","Una legge già approvata, in attesa dei decreti attuativi.","Una legge confermata da un referendum popolare."],right:0,why:"APE è una proposta da conoscere, discutere e valutare. Per diventare legge deve seguire il procedimento previsto dalla Costituzione."},
+{stage:0,title:"Il Comune riceve una direttiva da un'Assemblea APE. Che cosa deve fare?",context:"Qui si decide se la voce dei cittadini resta nel cassetto.",opts:["Attuarla sempre, senza poter dire di no.","Attuarla, oppure spiegare in pubblico perché non lo fa.","Protocollarla e rispondere solo se lo ritiene utile."],right:1,why:"Chi riceve una direttiva deve attuarla, oppure motivare in pubblico perché non lo fa."},
+{stage:1,title:"Come si entra in un'Assemblea APE?",context:"Indovina il meccanismo previsto dalla proposta.",opts:["Con un'elezione, presentandosi in una lista.","Con una nomina del sindaco fra persone esperte.","Con un sorteggio fra i cittadini, secondo criteri stabiliti."],right:2,why:"I cittadini sono estratti a sorte. L'idea è coinvolgere persone diverse, non solo chi fa già politica."},
+{stage:1,title:"In un quartiere gli autobus non passano. Che cosa può fare l'Assemblea?",context:"Meno attese alla fermata, per favore.",opts:["Approvare una legge sui trasporti.","Esaminare il problema in sedute pubbliche e mandare una direttiva a chi deve decidere.","Gestire direttamente le linee al posto del Comune."],right:1,why:"Le Assemblee non fanno leggi e non governano: mandano direttive a Comuni, Regioni e Governo."},
+{stage:2,title:"Un'associazione entra nella Rete APE. Che cosa le viene chiesto?",context:"Stessa maglietta? Stesso slogan? Stessa ricetta del miele?",opts:["Collaborare alla pari, senza simboli, restando autonoma.","Fondersi con le altre in un'unica organizzazione.","Portare il proprio simbolo e un programma comune."],right:0,why:"Nella Rete APE si collabora alla pari e senza simboli. Fare rete non significa cancellare le identità."},
+{stage:2,title:"Chi aderisce alla Rete APE ha un posto nelle future Assemblee?",context:"Domanda trabocchetto per api molto attente.",opts:["Sì, i primi aderenti entrano di diritto.","Sì, un posto per ogni associazione aderente.","No: nelle Assemblee si entra solo per sorteggio."],right:2,why:"L'adesione alla Rete non dà alcun ruolo nelle future Assemblee: si entra solo per sorteggio."}
+];
+const stages=[["🗳️","Tra un voto e l'altro"],["💬","Meno spettatori, più protagonisti"],["🤝","Da soli si ronza, insieme si conta"]];
+const $=id=>document.getElementById(id);let index=0,points=0,answered=false,history=[];
+function view(name){for(const id of ["home","quiz","finish"])$(id).hidden=id!==name;window.scrollTo({top:0,behavior:"instant"})}
+function home(){index=0;points=0;history=[];answered=false;$("status").innerHTML="6 DOMANDE<strong>Il gioco</strong>";view("home");$("start").focus({preventScroll:true})}
+function shuffle(){for(const q of questions){const good=q.opts[q.right];for(let i=q.opts.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[q.opts[i],q.opts[j]]=[q.opts[j],q.opts[i]]}q.right=q.opts.indexOf(good)}}
+function start(){index=0;points=0;history=[];shuffle();render()}
+function render(){
+ answered=false;const q=questions[index];view("quiz");$("status").innerHTML="POLLINE<strong>"+points+" / 60</strong>";
+ $("stageIcon").textContent=stages[q.stage][0];$("stageName").textContent=stages[q.stage][1];$("counter").textContent=(index+1)+" di "+questions.length;
+ $("progress").innerHTML=questions.map((_,i)=>'<span class="'+(i<index?"done":i===index?"current":"")+'"></span>').join("");$("progress").setAttribute("aria-label","Domanda "+(index+1)+" di "+questions.length);
+ $("qTitle").textContent=q.title;$("qContext").textContent=q.context;$("feedback").hidden=true;$("next").hidden=true;
+ $("options").replaceChildren(...q.opts.map((option,i)=>{const b=document.createElement("button");b.type="button";b.className="option";const letter=document.createElement("span");letter.className="letter";letter.setAttribute("aria-hidden","true");letter.textContent=String.fromCharCode(65+i);const label=document.createElement("span");label.textContent=option;b.append(letter,label);b.addEventListener("click",()=>choose(i));return b}));
+ $("qTitle").focus({preventScroll:true});
+}
+function choose(selected){if(answered)return;answered=true;const q=questions[index],correct=selected===q.right;history.push(correct);if(correct)points+=10;$("status").innerHTML="POLLINE<strong>"+points+" / 60</strong>";
+ [...$("options").children].forEach((b,i)=>{b.disabled=true;if(i===q.right){b.classList.add("correct");b.firstChild.textContent="✓";b.setAttribute("aria-label","Risposta corretta: "+q.opts[i])}else if(i===selected){b.classList.add("wrong");b.firstChild.textContent="×";b.setAttribute("aria-label","Risposta scelta, non corretta: "+q.opts[i])}else b.classList.add("faded")});
+ $("feedback").className=correct?"feedback":"feedback retry";$("feedbackTitle").textContent=correct?"Ottimo ronzio! +10 granelli":"Nessun problema, si impara!";$("feedbackText").textContent=q.why;$("feedback").hidden=false;$("next").textContent=index===questions.length-1?"Scopri il risultato":questions[index+1].stage!==q.stage?"Prossima sfida":"Prossima domanda";$("next").hidden=false;$("next").focus({preventScroll:true});$("feedback").scrollIntoView({block:"nearest",behavior:"smooth"});
+}
+function next(){if(!answered)return;if(index===questions.length-1){finish();return}index++;render()}
+function finish(){view("finish");$("status").innerHTML="RISULTATO<strong>"+points+" / 60</strong>";$("score").textContent=points;$("pollen").innerHTML=history.map(ok=>'<span class="'+(ok?"on":"")+'"></span>').join("");const n=points/10;$("resultTitle").textContent=n===6?"Alveare in piena attività!":n>=4?"Ape curiosa!":"Ogni ronzio conta!";$("resultText").textContent=n===6?"Hai conosciuto tutti e sei gli aspetti del progetto. Continua a fare domande!":"Hai risposto correttamente a "+n+" domand"+(n===1?"a":"e")+" su sei. La curiosità vale più di una pagella!";$("copyStatus").textContent="";$("resultTitle").focus({preventScroll:true})}
+async function copy(){const message="🐝 Ho giocato a La democrazia non va in letargo! Ho raccolto "+points+" granelli di polline su 60. Sei domande per conoscere APE, Assemblea Popolare Ecumenica. Riesci a fare meglio? "+window.location.origin+window.location.pathname;if(navigator.share){try{await navigator.share({text:message});return}catch(e){if(e.name==="AbortError")return}}try{await navigator.clipboard.writeText(message);$("copyStatus").textContent="Risultato copiato! Puoi incollarlo in un messaggio."}catch{const t=document.createElement("textarea");t.value=message;t.readOnly=true;t.style.cssText="position:fixed;left:8px;right:8px;top:45%;width:calc(100% - 16px);z-index:5;height:100px";document.body.append(t);t.select();try{if(document.execCommand("copy")){$("copyStatus").textContent="Risultato copiato!";t.remove()}else{$("copyStatus").textContent="Seleziona e copia il testo. Tocca fuori per chiudere.";t.addEventListener("blur",()=>t.remove(),{once:true})}}catch{$("copyStatus").textContent="Seleziona e copia il testo.";t.addEventListener("blur",()=>t.remove(),{once:true})}}}
+$("start").addEventListener("click",start);$("restart").addEventListener("click",home);$("next").addEventListener("click",next);$("again").addEventListener("click",start);$("copy").addEventListener("click",copy);
+</script>
+</body></html>

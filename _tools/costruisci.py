@@ -439,6 +439,11 @@ def pagina(uscita, sorgente, titolo, anteprima, copiati):
         if len(tag) != 1:     # quello in testa e' gia' andato via col riquadro dell'autore
             stop(f'rete: aspettavo 1 ritratto di Nicotra nel testo, ne trovo {len(tag)}')
         corpo = corpo.replace(tag[0], '', 1)
+    if uscita == 'rete.html':
+        # 24/12/2026: rimando al gioco civico (gioco.html, pagina a se')
+        if corpo.count('<h2>Come aderire</h2>') != 1:
+            stop('rete: non trovo «Come aderire» per il rimando al gioco')
+        corpo = corpo.replace('<h2>Come aderire</h2>', '<p class="ape-gioco">&#128029; Quanto conosci il progetto APE? <a href="gioco.html"><strong>Gioca: sei domande, due minuti &rarr;</strong></a></p>\n' + '<h2>Come aderire</h2>')
     # 02/10/2026 Fernando: «va tolto Nicotra e PA… rendilo veramente aperto e neutro».
     # Via i blocchi che portano il marchio di PA: lo spot «Tocca a noi» (logo PA in ogni fotogramma),
     # il video di PensAttivo (la mascotte del movimento), il riquadro «Primo soggetto aderente».
