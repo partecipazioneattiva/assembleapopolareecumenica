@@ -4,6 +4,15 @@
  "voci": [
   {
    "data": "2026-12-24",
+   "tipo": "Attualità",
+   "titolo": "Buon Natale: l'APE è di tutti",
+   "riassunto": "E se quest'anno Babbo Natale ti portasse la tua voce?",
+   "url": "https://www.assembleapopolareecumenica.it/attualita.html#buon-natale-ape-e-di-tutti",
+   "immagine": "https://www.assembleapopolareecumenica.it/images/ape-natale-2026-poster.webp",
+   "miniatura": "https://www.assembleapopolareecumenica.it/images/mini-buon-natale-l-ape-di-tutti.webp"
+  },
+  {
+   "data": "2026-12-24",
    "tipo": "Gioco",
    "titolo": "La democrazia non va in letargo",
    "riassunto": "Quanto conosci il progetto APE? Sei domande, due minuti.",
