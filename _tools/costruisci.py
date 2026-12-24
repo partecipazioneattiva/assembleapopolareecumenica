@@ -820,8 +820,12 @@ def novita_home(voci):
     if h.count('</header>') != 1:
         stop('fascia Web TV: </header> non trovato una volta sola in index.html')
     # la fascia sta FUORI dall'area delle novita' (che sono posizionate in modo assoluto): subito sotto il menu
-    open(f, 'w', encoding='utf-8').write(h.replace('<!--NOVITA_HOME-->', blocco).replace('</header>', '</header>' + fascia, 1))
+    open(f, 'w', encoding='utf-8').write(h.replace('<!--NOVITA_HOME-->', blocco).replace('</header>', '</header>' + GIOCO_HOME + fascia, 1))
     print(f'  index.html   novita in testata: «{p["titolo"]}» + {len(altre)} precedenti')
+
+
+# 24/12/2026 Fernando: il gioco civico (gioco.html) si vede in home, subito sotto il menu
+GIOCO_HOME = '<a class="ape-gioco-home" href="gioco.html" style="display:block;background:#ffcb3d;color:#172922;text-align:center;padding:14px 16px;font-family:Montserrat,system-ui,sans-serif;font-weight:800;font-size:1.1em;text-decoration:none">&#128029; Gioca: quanto conosci il progetto APE? Sei domande, due minuti &rarr;</a>'
 
 
 # 11/10/2026 Fernando: il campanello delle notifiche come su PA. Sito APE aggiunto al suo account Webpushr
