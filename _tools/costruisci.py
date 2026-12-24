@@ -246,7 +246,7 @@ RISCRITTURE = {
     ],
 }
 # pagine APE: come si chiamano qui
-INTERNE = {'domande-e-risposte.html': 'domande-e-risposte.html', 'ape.html': './', 'rete-ape.html': 'rete.html', 'patto.html': 'patto.html', 'albo.html': 'albo.html', 'documenti.html': './#documenti-rete'}   # patto/albo: pagine proprie
+INTERNE = {'gioco.html': 'gioco.html', 'domande-e-risposte.html': 'domande-e-risposte.html', 'ape.html': './', 'rete-ape.html': 'rete.html', 'patto.html': 'patto.html', 'albo.html': 'albo.html', 'documenti.html': './#documenti-rete'}   # patto/albo: pagine proprie
 COPIA_FISSA = ['fonts']
 FOGLI = {'css/pa-leggibilita.css': 'css/ape-leggibilita.css', 'css/pa-base.css': 'css/ape-base.css'}
 
@@ -627,6 +627,9 @@ def json_s(s):
 # le altre novita' (video, pagine) si aggiungono in NOVITA. La home di PA legge questo file a ogni visita.
 NOVITA = [
     # (data AAAA-MM-GG, tipo, titolo, riassunto, indirizzo nel sito APE, immagine nel sito APE)
+    ('2026-12-24', 'Gioco', 'La democrazia non va in letargo',
+     'Quanto conosci il progetto APE? Sei domande, due minuti.',
+     'gioco.html', 'images/gioco-anteprima.jpg'),
     ('2026-10-02', 'Video', 'Il Progetto APE, spiegato per intero',
      'Undici minuti, con i documenti sullo schermo: il problema, le radici, le tre leggi, i costi e i punti deboli.',
      './#video-progetto', 'images/ape-progetto-spiegato-copertina.webp'),
